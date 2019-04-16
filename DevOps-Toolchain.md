@@ -7,7 +7,7 @@ In this workshop, we will introduce the DevOps toolchain and how to the tools to
 By the end of the workshop, you will know how to use
 * Git commands for source code management - branching, merging, and versioning.
 * Gradle to perform build, test, and code quality check.
-* JUnit to run unit testing.
+* JUnit to write unit testing.
 * Ansible and Jenkins to deploy application
 * Prometheus and Grafana for application monitoring
 
