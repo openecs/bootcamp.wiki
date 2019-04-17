@@ -1,3 +1,6 @@
+To practice DevOps, you need an isolated development environment without stepping over your team member, and yet able to collaborate with each other. Using virtualization technologies, you can create as many development environments as you want in your cloud. However it becomes challenging to keep all environments running and consistent. 
+
+With VirtualBox, Vagrant and a loaded laptop, you can setup a local development sandbox using the following steps.  
 
 
 ## Mac OS X
