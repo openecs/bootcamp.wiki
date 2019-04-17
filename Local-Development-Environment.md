@@ -1,4 +1,6 @@
-## Installing Command Line Tools on Mac OS X
+
+
+## Mac OS X
 
 1. Launch the Terminal in the Applications/Utilities folder or on the Launchpad
 2. Type the following command:
