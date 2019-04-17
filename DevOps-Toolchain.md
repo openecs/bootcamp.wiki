@@ -29,6 +29,15 @@ You will also need the Administrator permission to install the following softwar
 * Visual Studio Code
 * XCode Command Line (Mac OS X only)
 
-We recommend using a Macbook laptop and follow the steps in [Setup a Local Development Environment](https://github.com/openecs/bootcamp/wiki/Setup-a-Local-Development-Environment) to install the tools. With Mac OS X, we can use Ansible as a control machine. 
+We recommend using a Macbook laptop and follow the steps in [Setup a Local Development Environment](https://github.com/openecs/bootcamp/wiki/Setup-a-Local-Development-Environment) to install the tools. With Mac OS X, we can use it as a control machine to run Ansible commands and playbooks. 
 
 ## Sessions
+1. Setup a Local Development Environment (1 hour)
+2. Import a Java Project to GitHub (30 minutes)
+3. Create and Develop on a Feature Branch (30 minutes)
+4. Run Gradle Build Tasks (30 minutes)
+5. Pull Requests and Tagging (30 minutes)
+6. Create an Ansible Deployment Playbook (1 hour)
+7. Using Jenkins to Manage the Application Lifecycle (1 hour)
+8. Application Monitoring (30 minutes)
+
