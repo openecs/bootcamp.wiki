@@ -15,7 +15,12 @@ By the end of the workshop, you will know how to use
 This is an interactive and hands-on workshop using your own personal laptop.  
 
 ## Prerequisites
-* A laptop with Mac OS X 10.11.x above or Windows 10 Pro; 8GB Memory; 50GB or more of free disk space.
+You will need a laptop with the following specification.
+* OS: Mac OS X 10.11.x above or Windows 10 Pro
+* Memory: 8GB
+* Free Disk Space: 50GB or more
+
+You will also need the Administrator permission to install the following software tools.
 * Java 8
 * Gradle
 * VirtualBox
@@ -24,6 +29,6 @@ This is an interactive and hands-on workshop using your own personal laptop.
 * Visual Studio Code
 * XCode Command Line (Mac OS X only)
 
-If you are using a Macbook laptop, you can follow the [SETUP](https://github.com/openecs/bootcamp/blob/master/SETUP.md) steps to install the above tools.
+We recommend using a Mac OS X laptop and use this instructions, []() to setup a local development environment.
 
 ## Sessions
