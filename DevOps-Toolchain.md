@@ -4,7 +4,7 @@
 In this workshop, we will introduce the DevOps toolchain uses for coding, building, testing, deploying, and monitor applications. 
 
 ###  Objectives
-By the end of the workshop, you will learn how to practice DevOps automation using
+By the end of the workshop, you will learn how to use
 * Vagrant and VirtualBox
 * Git and GitHub
 * Gradle
