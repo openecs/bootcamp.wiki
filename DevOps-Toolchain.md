@@ -24,7 +24,7 @@ You will also need the Administrator permission to install the following softwar
 * Visual Studio Code
 * XCode Command Line (Mac OS X only)
 
-We recommend using a Macbook laptop and follow the steps in [Setup a Local Development Environment](https://github.com/openecs/bootcamp/wiki/Setup-a-Local-Development-Environment) to install the tools. With Mac OS X, we can use it as a control machine to run Ansible commands and playbooks. 
+We recommend using a Macbook and following the steps in [Setup a Local Development Environment](https://github.com/openecs/bootcamp/wiki/Setup-a-Local-Development-Environment) to install the essential tools. With a Macbook, you can use it as a control machine to run Ansible commands and playbooks. 
 
 ## Sessions
 1. Setup a Local Development Environment (1 hour)
