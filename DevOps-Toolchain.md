@@ -1,12 +1,12 @@
 ## About this Workshop
 
-### Goals
+### Goal
 In this workshop, we will introduce the DevOps toolchain uses for coding, building, testing, deploying, and monitor applications. 
 
-###  Objectives
-By the end of the workshop,
+###  Objective
+By the end of the workshop, you will learn how to setup a local development environment to practice DevOps automation.
 
-## Methods
+## Method
 This is an interactive and hands-on workshop using your own personal laptop.  
 
 ## Prerequisites
