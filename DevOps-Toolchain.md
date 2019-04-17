@@ -3,8 +3,14 @@
 ### Goal
 In this workshop, we will introduce the DevOps toolchain uses for coding, building, testing, deploying, and monitor applications. 
 
-###  Objective
-By the end of the workshop, you will learn how to setup a local development environment to practice DevOps automation.
+###  Objectives
+By the end of the workshop, you will learn how to use
+* Vagrant and VirtualBox
+* Git and GitHub
+* Gradle
+* Ansible
+* Jenkins
+* Prometheus and Grafana
 
 ## Method
 This is an interactive and hands-on workshop using your own personal laptop.  
