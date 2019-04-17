@@ -1,15 +1,10 @@
 ## About this Workshop
 
 ### Goals
-In this workshop, we will introduce the DevOps toolchain and how to the tools to code, build, test, deploy, and monitor a microservice application. 
+In this workshop, we will introduce the DevOps toolchain uses for coding, building, testing, deploying, and monitor applications. 
 
 ###  Objectives
-By the end of the workshop, you will know how to use
-* Git commands for source code management - branching, merging, and versioning.
-* Gradle to perform build, test, and code quality check.
-* JUnit to write unit testing.
-* Ansible and Jenkins to deploy and manage the application lifecycle
-* Prometheus and Grafana for application monitoring
+By the end of the workshop,
 
 ## Methods
 This is an interactive and hands-on workshop using your own personal laptop.  
@@ -33,9 +28,9 @@ We recommend using a Macbook laptop and follow the steps in [Setup a Local Devel
 
 ## Sessions
 1. Setup a Local Development Environment (1 hour)
-2. Branch and Merging Strategy using Git (1 hour)
-4. Buid Automation using Gradle (1 hour)
-6. Writing an Ansible Playbook for Deployment (1 hour)
-7. Managing the Application Lifecycle Using Jenkins (1 hour)
-8. Application Performance Monitoring (1 hour)
+2. Using Git for Source Code Management (1 hour)
+4. Using Gradle for Continuous Integration (1 hour)
+6. Using Ansible Playbook for Deployment (1 hour)
+7. Using Jenkins for Application Lifecycle Management (1 hour)
+8. Application Monitoring (1 hour)
 
