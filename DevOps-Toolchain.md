@@ -33,11 +33,9 @@ We recommend using a Macbook laptop and follow the steps in [Setup a Local Devel
 
 ## Sessions
 1. Setup a Local Development Environment (1 hour)
-2. Import a Java Project to GitHub (30 minutes)
-3. Create and Develop on a Feature Branch (30 minutes)
-4. Run Gradle Build Tasks (30 minutes)
-5. Pull Requests and Tagging (30 minutes)
-6. Create an Ansible Deployment Playbook (1 hour)
-7. Using Jenkins to Manage the Application Lifecycle (1 hour)
-8. Application Monitoring (30 minutes)
+2. Branch and Merging Strategy using Git (1 hour)
+4. Buid Automation using Gradle (1 hour)
+6. Writing an Ansible Playbook for Deployment (1 hour)
+7. Managing the Application Lifecycle Using Jenkins (1 hour)
+8. Application Performance Monitoring (1 hour)
 
