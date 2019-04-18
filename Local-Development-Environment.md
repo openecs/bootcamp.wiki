@@ -65,22 +65,18 @@ brew cask reinstall vagrant
 cd ~/workspace/bootcamp
 vagrant up
 ```
-From the Launchpad, open VirtualBox. You should see the two VMs, app01 and app02, are running.
-
-7. You can connect to a running VM with this command, vagrant ssh <hostname>. For example
+You should see the three VMs, app01, app02, and mon01 created and running. To connect to a VM,
 ```
 cd ~/workspace/bootcamp
 vagrant ssh app01
 ```
-8. To destroy the two VMs, execute this command inside iTerm2.
+6. To destroy the local development environment,
 ```
 cd ~/workspace/bootcamp
 vagrant destroy
 ```
-
-9. To activate Docker, open Docker from Lauchpad to start and configure the Docker Daemon to run. Once done, you can run the docker commands like
+7. Finally, activate Docker by opening the Docker application from Launchpad to start and configuration. When done, you can run the docker commands like
 ```
 docker ps
 ```
 
-## Installing Command Line Tools on Windows
