@@ -1,28 +1,26 @@
-To practice DevOps, you need an isolated development environment without stepping over your team member, and yet be able to collaborate with each other. Using virtualization technologies, you can create as many development environments as you want in your cloud to support development and testing. However it becomes challenging to keep all environments running and consistent. 
+Many companies start implementing DevOps without a process to onboard engineers and setup a local isolated development environment that mirrors production. Here are some common DevOps environment problems.
+* Stepping over each other in shared development environments
+* Having different version of software or tools installed
+* Taking too long to spin up and down virtual machines
+* Having different configurations between development and production environments
+* Not able to version control the DevOps tools and configurations.
 
-With VirtualBox, Vagrant and a loaded laptop, you can setup a local development sandbox easily. To enforce the tools and their versions, you can version control the Brewfile used for installation on the OS X platform.  
+With VirtualBox, Vagrant and Ansible, you can provision your local development environment the same way as production using the same software version and configurations.
 
-
-## Mac OS X
-
+## Setting a Local Development Environment on Mac OS X  
 1. Launch the Terminal in the Applications/Utilities folder or on the Launchpad
-2. Type the following command:
-
+2. Install the XCode command line tools
 ```
 xcode-select --install
 ```
-
-3. A software update popup window will appear. Click the "Install" button. Then agree to the Term of Service to proceed.
-
 This will install the entire XCode development toolkit package to the following directory.
 ```
 /Library/Developer/CommandLineTools/
 ```
-4. Next, install the Homebrew package management system for Mac OS X
+3. Install Homebrew, a Mac OS X package manager.
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
-
 It will install the following script and directories:
 ```
 ==> This script will install:
@@ -50,20 +48,19 @@ It will install the following script and directories:
 /usr/local/Homebrew
 /usr/local/Frameworks
 ```
-5. Once Homebrew installed, you can now download this repo and run the brew command to install the rest of the tools specified in the Brewfile. Assume the workspace directory is already created.
+4. Download the bootcamp project from GitHub to install the DevOps toolchain defined in the Brewfile. Assume the workspace directory is already created.
 ```
 cd ~/workspace
 git clone https://github.com/openecs/bootcamp.git
 cd bootscamp
 brew bundle
 ```
-Note for High Sierra 10.13 or above, VirtualBox installation will fail unless you allow loading new system extenstion(s) in System Preferences > Security & Privacy. Click the "Allow" button and reinstall with the following command.
+Note, for High Sierra 10.13 or above, VirtualBox installation will fail unless you allow loading new system extension(s) in System Preferences > Security & Privacy. Click the "Allow" button and reinstall with the following command. In this case you will need to manually re-install VirtualBox and Vagrant.
 ```
 brew cask install virtualbox
 brew cask reinstall vagrant
 ```
-
-6. To verify the tools are installed, open the installed iIterm2 terminal application from Lauchpad and execute the following comand to spin up two virtual machines (VMs) in VirtualBox.
+5. With the toolchain installed, you can now provision your local development environment on VirtualBox.
 ```
 cd ~/workspace/bootcamp
 vagrant up
