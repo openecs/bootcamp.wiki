@@ -11,7 +11,7 @@ In this hands-on workshop, we will show you how to version control, build, test,
 |Version Control|Git|30 minutes|
 |Build Automation|Gradle|30 minutes|
 |Testing|JUnit| 30 minutes|
-|Continuous Integration|Jenkins|30 minutes|
+|Continuous Integration|Jenkins|1 hour|
 |Configuration Management|Ansible|1 hour|
 |Application Monitoring|Prometheus, Grafana|30 minutes|
 
