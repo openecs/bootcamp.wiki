@@ -82,3 +82,30 @@ You can customize your local development environment by changing the Vagrantfile
 docker ps
 ```
 
+## Setting a Local Development Environment on Windows
+1. Download and install Java 8
+```
+https://www.oracle.com/technetwork/java/javase/downloads/index.html
+```
+2. Install Gradle build tool for Java
+```
+https://docs.gradle.org/current/userguide/installation.html
+```
+3. Download and setup VirtualBox
+```
+https://www.virtualbox.org/wiki/Downloads
+``` 
+4. Install Git for Windows
+```
+https://git-scm.com/download/win
+```
+5. Install Vagrant
+```
+https://www.vagrantup.com/downloads.html
+```
+you must ensure that Hyper-V is not enabled on Windows. You can turn off the feature by running this Powershell command
+```
+Disable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V-All
+```
+6. Install Ansible
+While Ansible is not supported on Windows, it is very easy to get it up and running on VirtualBox using a Vagrant Ansible Box.
