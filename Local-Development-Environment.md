@@ -1,4 +1,4 @@
-Many companies start implementing DevOps without a process to onboard engineers and setup a local isolated development environment that mirrors production. Here are some common DevOps environment problems.
+Many companies start implementing DevOps without a process to onboard engineers and setup a local isolated development environment. Here are some common DevOps environment problems.
 * Stepping over each other in shared development environments
 * Having different version of software or tools installed
 * Taking too long to spin up and down virtual machines
