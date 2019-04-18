@@ -75,6 +75,8 @@ vagrant ssh app01
 cd ~/workspace/bootcamp
 vagrant destroy
 ```
+You can customize your local development environment by changing the Vagrantfile provided in the downloaded repo. Then repeat step 5 to provision the environment again.
+
 7. Finally, activate Docker by opening the Docker application from Launchpad to start and configuration. When done, you can run the docker commands like
 ```
 docker ps
