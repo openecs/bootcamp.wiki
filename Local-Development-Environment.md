@@ -108,4 +108,10 @@ you must ensure that Hyper-V is not enabled on Windows. You can turn off the fea
 Disable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V-All
 ```
 6. Install Ansible
+
 While Ansible is not supported on Windows, it is very easy to get it up and running on VirtualBox using a Vagrant Ansible Box.
+```
+Vagrant.configure("2") do |config|
+  config.vm.box = "ansible/tower"
+end
+```
