@@ -8,9 +8,8 @@ In this hands-on workshop, we will show you how to version control, build, test,
 |Subject|Tool|Duration|
 |-------|----|--------|
 |Virtualization|VirtualBox, Vagrant| 1 hour|
-|Version Control|Git|30 minutes|
-|Build Automation|Gradle|30 minutes|
-|Testing|JUnit| 30 minutes|
-|Deployment|Ansible, Jenkins|2 hour|
-|Application Monitoring|Prometheus, Grafana|30 minutes|
+|Version Control|Git|1 hour|
+|Build Automation|Gradle|1 hour|
+|Deployment|Ansible, Jenkins|1 hour|
+|Application Monitoring|Prometheus, Grafana|1 hour|
 
