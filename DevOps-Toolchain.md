@@ -1,15 +1,22 @@
 ## About DevOps Toolchain
-DevOps is simply a practice to reduce cycle time using a set of tools to automate software development and delivery.
+DevOps toolchain is a set of tools used to automate and reduce development and operations cycle time.
 
 ## Objectives
-In this hands-on workshop, we will show you how to version control, build, test, deploy and monitor a microservice using a set of tools. You will also learn how to setup a local virtual development environment in your laptop. Upon completion, you will learn the key skills and tools necessary to excel as a DevOps engineer.
+At the end of this hands-on workshop, you will learn how to setup a local DevOps environment and use the toolchain to build, test, deploy, and monitor a Spring Boot based microservice.
 
 ## Sessions
-|Subject|Tool|Duration|
-|-------|----|--------|
-|Virtualization|VirtualBox, Vagrant| 1 hour|
-|Version Control|Git|1 hour|
-|Build Automation|Gradle, JUnit|1 hour|
-|Deployment|Ansible, Jenkins|1 hour|
-|Application Monitoring|Prometheus, Grafana|1 hour|
 
+1. Setup a local DevOps environment using Vagrantfile
+2. Use a Ansible playbook to install and configure Jenkins, Prometheus and Grafana
+3. Deploy a Spring Boot microservice using Ansible and Jenkins
+4. Clone, version control, build, test, and create/tag a release using Git and Gradle
+5. Instrument and monitor the microservice health and performance metrics
+
+Prerequisites:
+1. A Windows 10 or Mac OS X Laptop
+2. Basic Windows and Linux Command
+3. Basic Java Programming
+4. A GitHub Account
+
+To prepare for the bootcamp, we suggest you to use the following [steps](https://github.com/openecs/bootcamp/wiki/Local-Development-Environment
+) to install the tools prior to the bootcamp.
