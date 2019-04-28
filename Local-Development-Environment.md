@@ -1,11 +1,11 @@
-Many companies start implementing DevOps without a process to onboard engineers and setup a local isolated development environment. Here are some common DevOps environment problems.
+Having a local and isolated development sandbox environment is essential to practice DevOps automation and configuration. A local development sandbox will help you avoid some of these common DevOps problems.
 * Stepping over each other in shared development environments
 * Having different version of software or tools installed
 * Taking too long to spin up and down virtual machines
 * Having different configurations between development and production environments
 * Not able to version control the DevOps tools and configurations.
 
-With VirtualBox, Vagrant and Ansible, you can provision your local development environment the same way as production using the same software version and configurations.
+With VirtualBox, Vagrant and Ansible, you can provision your local development environment the same way as production using the same software version and configurations. 
 
 ## Setting a Local Development Environment on Mac OS X  
 1. Launch the Terminal in the Applications/Utilities folder or on the Launchpad
