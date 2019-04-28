@@ -107,7 +107,7 @@ you must ensure that Hyper-V is not enabled on Windows. You can turn off the fea
 ```
 Disable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V-All
 ```
-6. Download the bootcamp project and provision the local development virtual machines (VMs)
+6. Download the bootcamp project and provision the local development virtual machines (VMs). Open a Git for Windows command line window.
 ```
 cd ~/workspace
 git clone https://github.com/openecs/bootcamp.git
