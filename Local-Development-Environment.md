@@ -115,3 +115,13 @@ Vagrant.configure("2") do |config|
   config.vm.box = "ansible/tower"
 end
 ```
+Using a Ubuntu VM
+```
+cd ~/workspace
+cd bootcamp
+vagrant ssh <vm-name>
+sudo apt-get update
+sudo apt-get install software-properties-common
+sudo apt-add-repository --yes --update ppa:ansible/ansible
+sudo apt-get install ansible
+```
