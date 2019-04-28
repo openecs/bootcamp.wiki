@@ -107,14 +107,21 @@ you must ensure that Hyper-V is not enabled on Windows. You can turn off the fea
 ```
 Disable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V-All
 ```
-6. Install Ansible
+6. Download the bootcamp project and provision the local development virtual machines (VMs)
+```
+cd ~/workspace
+git clone https://github.com/openecs/bootcamp.git
+cd bootscamp
+vagrant up
+```
+7. Install Ansible
 
 While Ansible is not supported on Windows, it is very easy to get it up and running on VirtualBox using an Ubuntu VM.
 
 ```
 cd ~/workspace
 cd bootcamp
-vagrant ssh <vm-name>
+vagrant ssh <vm-name>|ops01
 sudo apt-get update
 sudo apt-get install software-properties-common
 sudo apt-add-repository --yes --update ppa:ansible/ansible
