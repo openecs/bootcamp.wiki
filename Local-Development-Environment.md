@@ -65,10 +65,10 @@ brew cask reinstall vagrant
 cd ~/workspace/bootcamp
 vagrant up
 ```
-You should see the three VMs, app01, app02, and mon01 created and running. To connect to a VM,
+You should see the three VMs, dev01, dev02, and ops01 created and running. To connect to a VM,
 ```
 cd ~/workspace/bootcamp
-vagrant ssh app01
+vagrant ssh dev01
 ```
 6. To destroy the local development environment,
 ```
@@ -80,6 +80,19 @@ You can customize your local development environment by changing the Vagrantfile
 7. Finally, activate Docker by opening the Docker application from Launchpad to start and configuration. When done, you can run the docker commands like
 ```
 docker ps
+```
+8. Provision the Ansible Control Machine (ops01) using Vagrant
+
+Edit the Vagrantfile to uncomment the following lines
+```
+#    ops01.vm.provision "ansible" do |ansible|
+#      ansible.playbook = "playbooks/ops-console.yml"
+#    end  
+```
+Then
+```
+cd ~/workspace/bootcamp
+vagrant up ops01 --provision
 ```
 
 ## Setting a Local Development Environment on Windows
