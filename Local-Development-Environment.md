@@ -127,3 +127,12 @@ sudo apt-get install software-properties-common
 sudo apt-add-repository --yes --update ppa:ansible/ansible
 sudo apt-get install ansible
 ```
+8. Run an Ansible Playbook Locally
+```
+vagrant ssh <vm-name>|ops01
+mkdir -p ~/workspace
+cd ~/workspace
+git clone https://github.com/openecs/bootcamp.git
+cd bootcamp/playbooks
+ansible-playbook --connection=local -i ops01, ops-console.yml
+``` 
