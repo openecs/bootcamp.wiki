@@ -6,3 +6,20 @@ For the local development environment, we also install the following automation 
 * Prometheus
 * Grafana
 
+## Setup and Installation
+
+On a Mac OS laptop, edit the Vagrantfile to uncomment the following lines
+```
+#    ops01.vm.provision "ansible" do |ansible|
+#      ansible.playbook = "playbooks/ops-console.yml"
+#    end 
+```
+Then, use the Vagrant Ansible provision module to install Ansible, Jenkins, Prometheus, and Grafana on the control node.
+```
+vagrant up ops01 --provision
+```
+
+On a Windows machine, you will need to login to the control machine first. Then run the installation there.
+```
+vagrant ssh ops01
+
