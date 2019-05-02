@@ -52,7 +52,7 @@ It will install the following script and directories:
 ```
 cd ~/workspace
 git clone https://github.com/openecs/bootcamp.git
-cd bootscamp
+cd bootcamp
 brew bundle
 ```
 Note, for High Sierra 10.13 or above, VirtualBox installation will fail unless you allow loading new system extension(s) in System Preferences > Security & Privacy. Click the "Allow" button and reinstall with the following command. In this case you will need to manually re-install VirtualBox and Vagrant.
