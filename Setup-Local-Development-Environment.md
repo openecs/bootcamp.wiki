@@ -70,30 +70,6 @@ You should see the three VMs, dev01, dev02, and ops01 created and running. To co
 cd ~/workspace/bootcamp
 vagrant ssh dev01
 ```
-6. To destroy the local development environment,
-```
-cd ~/workspace/bootcamp
-vagrant destroy
-```
-You can customize your local development environment by changing the Vagrantfile provided in the downloaded repo. Then repeat step 5 to provision the environment again.
-
-7. Finally, activate Docker by opening the Docker application from Launchpad to start and configuration. When done, you can run the docker commands like
-```
-docker ps
-```
-8. Provision the Ansible Control Machine (ops01) using Vagrant
-
-Edit the Vagrantfile to uncomment the following lines
-```
-#    ops01.vm.provision "ansible" do |ansible|
-#      ansible.playbook = "playbooks/ops-console.yml"
-#    end  
-```
-Then
-```
-cd ~/workspace/bootcamp
-vagrant up ops01 --provision
-```
 
 ## Setting a Local Development Environment on Windows
 1. Download and install Java 8
@@ -127,25 +103,12 @@ git clone https://github.com/openecs/bootcamp.git
 cd bootscamp
 vagrant up
 ```
-7. Install Ansible
 
-While Ansible is not supported on Windows, it is very easy to get it up and running on VirtualBox using an Ubuntu VM.
+## Destroy the Environment,
+```
+cd ~/workspace/bootcamp
+vagrant destroy
+```
 
-```
-cd ~/workspace
-cd bootcamp
-vagrant ssh <vm-name>|ops01
-sudo apt-get update
-sudo apt-get install software-properties-common
-sudo apt-add-repository --yes --update ppa:ansible/ansible
-sudo apt-get install ansible
-```
-8. Run an Ansible Playbook Locally
-```
-vagrant ssh <vm-name>|ops01
-mkdir -p ~/workspace
-cd ~/workspace
-git clone https://github.com/openecs/bootcamp.git
-cd bootcamp/playbooks
-ansible-playbook --connection=local -i ops01, ops-console.yml
-``` 
+## Customize the Environment 
+You can customize your local development environment by changing the Vagrantfile provided in the downloaded repo. Then repeat setup step to spin up the environment again.
