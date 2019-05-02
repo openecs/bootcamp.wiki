@@ -7,7 +7,7 @@ Having a local and isolated development sandbox environment is essential to prac
 
 With VirtualBox, Vagrant and Ansible, you can provision your local development environment the same way as production using the same software version and configurations. 
 
-## Setting a Local Development Environment on Mac OS X  
+## Mac OS Environment 
 1. Launch the Terminal in the Applications/Utilities folder or on the Launchpad
 2. Install the XCode command line tools
 ```
@@ -65,13 +65,8 @@ brew cask reinstall vagrant
 cd ~/workspace/bootcamp
 vagrant up
 ```
-You should see the three VMs, dev01, dev02, and ops01 created and running. To connect to a VM,
-```
-cd ~/workspace/bootcamp
-vagrant ssh dev01
-```
 
-## Setting a Local Development Environment on Windows
+## Windows Environment
 1. Download and install Java 8
 ```
 https://www.oracle.com/technetwork/java/javase/downloads/index.html
@@ -104,11 +99,32 @@ cd bootscamp
 vagrant up
 ```
 
-## Destroy the Environment,
+## Connect to Environment
+You should see the three VMs, dev01, dev02, and ops01 created and running. To connect to a VM,
 ```
 cd ~/workspace/bootcamp
-vagrant destroy
+vagrant ssh dev01
+```
+or
+```
+ssh vagrant@<vm name>
+```
+
+## Destroy the Environment
+You can destroy the whole environment, or just a VM
+```
+cd ~/workspace/bootcamp
+vagrant destroy [<vm-name>]
 ```
 
 ## Customize the Environment 
 You can customize your local development environment by changing the Vagrantfile provided in the downloaded repo. Then repeat setup step to spin up the environment again.
+
+## VM Lifecycle Management
+```
+vagrant up <vm name> --provision
+vagrant halt <vm name>
+vagrant suspend <vm name>
+vagrant destroy <vm name>
+
+```
