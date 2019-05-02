@@ -22,4 +22,14 @@ vagrant up ops01 --provision
 On a Windows machine, you will need to login to the control machine first. Then run the installation there.
 ```
 vagrant ssh ops01
+sudo apt-get update
+sudo apt-get install software-properties-common
+sudo apt-add-repository --yes --update ppa:ansible/ansible
+sudo apt-get install ansible
 
+mkdir -p ~/workspace
+cd ~/workspace
+git clone https://github.com/openecs/bootcamp.git
+cd bootcamp/playbooks
+ansible-playbook --connection=local -i ops01, ops-console.yml
+``` 
