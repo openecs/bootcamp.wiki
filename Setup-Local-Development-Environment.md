@@ -99,7 +99,7 @@ cd bootscamp
 vagrant up
 ```
 
-## Connect to Environment
+## Connect to the Environment
 You should see the three VMs, dev01, dev02, and ops01 created and running. To connect to a VM,
 ```
 cd ~/workspace/bootcamp
