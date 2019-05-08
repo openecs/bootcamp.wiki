@@ -27,4 +27,5 @@ To add the SSH public key to Github,
 
 1. Login to Github
 2. Click the "account" dropdown menu (upper right corner of the page), then select "Settings" 
-3. 
+3. Select "SSH GPG Keys" and click the "New SSH Key" button
+4. Enter the key name and page the content of the SSH public key file (~/.id_rsa.pub)
