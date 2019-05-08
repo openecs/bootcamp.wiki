@@ -25,4 +25,31 @@ We'll need to install the following plugins in order to create a parameterized j
 * Active Choice (uno-choice)
 * Ansible (ansible)
 
+## Create the Deployment Job
+
+1. Create an "Applications" folder. Click "create new jobs". Then enter and select the following.
+```
+Enter an item name: applications
+Select "Folder"
+```
+Then, click the "OK" button then enter
+```
+Display Name: Applications"
+```
+Click the "Save" button
+
+Groovy script to get the Jenkins Global environment properties, VALID_ENV. 
+
+Script:
+```
+import jenkins.model.*
+
+def envVars = Jenkins.instance.getGlobalNodeProperties()[0].getEnvVars()
+
+return envVars['VALID_ENV'].tokenize(',')
+```
+Fallback Script:
+```
+return ['local']
+```
 
