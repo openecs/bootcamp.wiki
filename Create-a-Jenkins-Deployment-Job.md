@@ -19,6 +19,10 @@ Private Key: Enter directly ( and paste the content of ~/.ssh/id_rsa)
 
 If you use a different key different than above for Github, repeat the step above. The ID and user name should be matched with the Githud username.
 
+## Installing  Plugins
 
+We'll need to install the following plugins in order to create a parameterized job. You should have select to install the recommended plugins when installing or activating Jenkins the first time.
+* Active Choice (uno-choice)
+* Ansible (ansible)
 
 
