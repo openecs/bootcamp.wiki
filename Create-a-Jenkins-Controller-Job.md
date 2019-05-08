@@ -28,6 +28,12 @@ return envVars['VALID_ENV'].tokenize(',')
 return ['local']
 ```
 
+### NODES
+**Description**
+```
+If given, deploy to given nodes (i.e., dev01, dev02)
+```
+
 ### ACTION
 **Choices**
 ```
