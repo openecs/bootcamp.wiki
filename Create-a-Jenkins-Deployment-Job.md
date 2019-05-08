@@ -48,8 +48,7 @@ Click the "Save" button
   * NODES (String Parameter)
 
 ### ENV
-
-#### Script
+**Script**
 ```
 import jenkins.model.*
 
@@ -57,13 +56,14 @@ def envVars = Jenkins.instance.getGlobalNodeProperties()[0].getEnvVars()
 
 return envVars['VALID_ENV'].tokenize(',')
 ```
-#### Fallback Script
+
+**Fallback Script**
 ```
 return ['local']
 ```
+
 ### VERSION
-
-#### Script
+**Script**
 ```
 import groovy.json.JsonSlurper;
 import jenkins.model.*
@@ -78,123 +78,3 @@ def jsonData = slurper.parse(new URL(tagsUrl))
 
 return jsonData.name
 ```
-import groovy.json.JsonSlurper;
-import jenkins.model.*
-
-//def envVars = Jenkins.instance.getGlobalNodeProperties()[0].getEnvVars()
-//def gitUrl = envVars['DEFAULT_GIT_URL']
-
-def tagsUrl = "https://api.github.com/repos/openecs/iotms/tags"
-
-def slurper = new JsonSlurper()
-def jsonData = slurper.parse(new URL(tagsUrl))
-
-return jsonData.name
-```
-
-#### Fallback Script
-```
-return ['0.6.0']
-```
-
-### NODES
-
-#### Description
-```
-If given, deploy to given nodes (i.e., dev01, dev02)
-```
-
-### Pipeline Script
-```
-pipeline {
-    agent {
-        node {
-            label 'master'
-            customWorkspace "workspace/${env.JOB_NAME}"
-        }
-    }
-    environment {
-        TARGET_ENV = "dev"
-        ANSIBLE_HOST_KEY_CHECKING = "False"
-        ANSIBLE_LIMIT = ""
-        SSH_KEY = "ansible"
-    }
-    stages {
-        stage('Preparation') {
-            steps {
-                echo 'Checkout the deployer'
-                
-                git branch: 'master',
-                    credentialsId: "git",
-                    url: "https://github.com/openecs/deployer"                    
-            }
-        }
-        stage('Deployment') {
-            steps {
-                echo 'Deployment'
-                script {
-                    if ( "${params.ENV}" == 'prod') {
-                        SSH_KEY = 'ansible-prod'
-                    }
-                }                
-                
-                ansiblePlaybook credentialsId: "ansible", 
-                	inventory: "${WORKSPACE}/playbooks/inventories/${params.ENV}/hosts", 
-                	playbook: "${WORKSPACE}/playbooks/iotms-deployer.yml",
-                	extras: "-e app_version=${params.VERSION}"
-                    	
-            }
-        }
-        stage('Validation') {
-            steps {
-                echo 'Run smoke testing'
-            }
-        }
-    }
-
-    post {
-        always {
-            echo "Send notification"
-            wrap([$class: 'BuildUser']) {
-                // requires user build vars plugin installed
-                /*
-                mail to: "${BUILD_USER_EMAIL}",
-                    from: 'notification@naehas.com', 
-                    replyTo: 'no-reply@naehas.com', 
-                    subject: "Jenkins job ${JOB_BASE_NAME} (${BUILD_NUMBER}) execution status - $currentBuild.currentResult",
-                    body: "Please go to ${BUILD_URL} and verify the build.\n\nNODE: ${NODE_NAME}\nDURATION: ${currentBuild.duration}ms"
-                */
-            }
-                    
-        }
-        changed {
-            echo "changed"
-        }
-        fixed {
-            echo "fixed"
-        }
-        regression {
-            echo "regression"
-        }
-        aborted {
-            echo "aborted"
-        }        
-        success {
-            echo "success"
-        }
-        failure {
-            echo "failure"
-        }
-        unstable {
-            echo "unstable"
-        }
-        unsuccessful {
-            echo "unsuccessful"
-        }
-        cleanup {
-            echo "cleanup"
-        }        
-    }
-}
-```
-
