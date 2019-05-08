@@ -147,8 +147,8 @@ pipeline {
                 // requires user build vars plugin installed
                 /*
                 mail to: "${BUILD_USER_EMAIL}",
-                    from: 'notification@naehas.com', 
-                    replyTo: 'no-reply@naehas.com', 
+                    from: 'notification@openecs.com', 
+                    replyTo: 'no-reply@openecs.com', 
                     subject: "Jenkins job ${JOB_BASE_NAME} (${BUILD_NUMBER}) execution status - $currentBuild.currentResult",
                     body: "Please go to ${BUILD_URL} and verify the build.\n\nNODE: ${NODE_NAME}\nDURATION: ${currentBuild.duration}ms"
                 */
