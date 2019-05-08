@@ -84,7 +84,7 @@ return jsonData.name
 return ['0.6.0']
 ```
 
-### Version
+### NODES
 **Description**
 ```
 If given, deploy to given nodes (i.e., dev01, dev02)
