@@ -2,7 +2,7 @@
 
 To fork (copy) the repo, openecs/itoms, to your personal Github account,
 
-1. Login to you personal Github account
+1. Login to your personal Github account
 2. Open "https://github.com/openecs/iotms"
 3. Find and click the "Fork" button to start copying the project.
 
