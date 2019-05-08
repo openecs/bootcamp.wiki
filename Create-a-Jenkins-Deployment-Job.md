@@ -185,3 +185,7 @@ pipeline {
     }
 }
 ```
+3. Click the "Save" or "Apply" button to save the change
+
+To test the deployment, click the "Deploy IoT Microservices" job. Then click "Build with Parameters" link on the left control panel.
+
