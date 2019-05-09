@@ -8,12 +8,16 @@ cd ~/workspace
 git clone git@github.com:<account>/iotms
 ```
 
+## Common Used Commands
+```
 ./gradlew tasks
 ./gradlew --dry-run build
 ./gradlew clean build
 ./gradlew check
 ./gradlew jacocoTestReport
+```
 
+## Project Directory Structure
 
 To list the project directory structure
 ```
@@ -145,3 +149,7 @@ $ tree -d
                 └── openecs
                     └── iotms
 ```
+
+## Build Reports
+
+To view the test results, bug, coding style and test coverage, explore and open the html reports in the ./build/reports directory.
