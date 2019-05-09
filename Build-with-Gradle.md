@@ -6,6 +6,7 @@ To see how Gradle works, clone this simple Java Microservices project.
 ```
 cd ~/workspace
 git clone git@github.com:<account>/iotms
+cd iotms
 ```
 
 ## Common Used Commands
