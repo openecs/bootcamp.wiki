@@ -19,6 +19,7 @@ To list the project directory structure
 ```
 $ tree -d
 ```
+
 **Before the Build:**
 ```
 .
@@ -54,7 +55,7 @@ $ tree -d
 ```
 
 **After the Build:**
----
+```
 .
 ├── bin
 ├── build
