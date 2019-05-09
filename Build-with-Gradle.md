@@ -16,6 +16,109 @@ cd iotms
 ./gradlew clean build
 ./gradlew check
 ./gradlew jacocoTestReport
+./gradlew zip
+```
+
+## build.gradle
+```
+plugins {
+	id 'groovy'
+	id 'org.springframework.boot' version '2.1.4.RELEASE'
+	id 'java-library'
+	id 'maven-publish'
+	id 'com.github.spotbugs' version '1.7.1'
+	id 'checkstyle'
+	id 'jacoco'
+}
+
+spotbugs {
+  toolVersion = '3.1.12'
+	ignoreFailures = true
+}
+
+
+tasks.withType(com.github.spotbugs.SpotBugsTask) {
+	reports {
+		xml.enabled = false
+		html.enabled = true
+	}
+}
+
+checkstyle {
+	//http://checkstyle.sourceforge.net/
+	//toolVersion '7.8.1'
+	ignoreFailures = true
+}
+
+tasks.withType(Checkstyle) {
+	reports {
+		xml.enabled = true
+		html.enabled = true
+	}
+}
+
+jacoco {
+  toolVersion = "0.8.3"
+}
+
+apply plugin: 'io.spring.dependency-management'
+
+// Set the project information
+group = 'com.openecs'
+version = '0.3.0'
+sourceCompatibility = '1.8'
+
+repositories {
+	mavenCentral()
+}
+
+// Expose the build information such as project name, version etc
+springBoot {
+  buildInfo()
+}
+
+
+dependencies {
+	implementation 'org.springframework.boot:spring-boot-starter-actuator'
+	implementation 'org.springframework.boot:spring-boot-starter-thymeleaf'
+	implementation 'org.springframework.boot:spring-boot-starter-web'
+  implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+
+	implementation 'io.micrometer:micrometer-registry-prometheus:latest.release'
+	implementation 'io.springfox:springfox-swagger2:latest.release'
+	implementation 'io.springfox:springfox-swagger-ui:latest.release'	
+  implementation 'com.h2database:h2'		
+
+	// Uses for auto change detection and auto build
+	runtimeOnly 'org.springframework.boot:spring-boot-devtools'
+
+  //Json Utility Libraries
+	//https://github.com/FasterXML/jackson-core
+	implementation 'com.fasterxml.jackson.core:jackson-core:2.9.8'
+	implementation 'com.fasterxml.jackson.core:jackson-annotations:2.9.8'
+	implementation 'com.fasterxml.jackson.core:jackson-databind:2.9.8'
+	implementation 'com.jayway.jsonpath:json-path:2.4.0'	
+
+	//Spring Boot and JUnit Testing
+	testImplementation 'org.springframework.boot:spring-boot-starter-test'
+}
+
+test {
+	reports {
+		junitXml.enabled = false
+		html.enabled = true		
+	}
+	ignoreFailures = true              
+}
+
+// Create a zip package
+task zip(type: Zip, dependsOn: 'jar') {
+	from (tasks.jar.archivePath) {
+		into 'lib'
+	}
+	from ('bin/') into 'bin'
+}
+
 ```
 
 ## Project Directory Structure
