@@ -17,6 +17,9 @@ cd iotms
 ./gradlew check
 ./gradlew jacocoTestReport
 ./gradlew zip
+
+./gradlew build -t
+./gradlew bootRun
 ```
 
 ## build.gradle
