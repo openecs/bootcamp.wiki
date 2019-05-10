@@ -22,6 +22,7 @@ If you use a different key different than above for Github, repeat the step abov
 ## Installing  Plugins
 
 We'll need to install the following plugins in order to create a parameterized job. You should have select to install the recommended plugins when installing or activating Jenkins the first time.
+* Thin Backup (thinBackup)
 * Active Choice (uno-choice)
 * Ansible (ansible)
 
