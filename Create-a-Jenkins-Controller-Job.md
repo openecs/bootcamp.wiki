@@ -57,6 +57,7 @@ pipeline {
         TARGET_ENV = "dev"
         ANSIBLE_HOST_KEY_CHECKING = "False"
         ANSIBLE_LIMIT = ""
+        SSH_KEY = "vagrant"
     }
     stages {
         stage('Preparation') {
@@ -71,17 +72,10 @@ pipeline {
         stage('Deployment') {
             steps {
                 echo 'Deployment'
-                script {
-                    if ( params.ENV == 'prod') {
-                        env.SSH_KEY = 'ansible_prod'
-                    }
-                }                
-                
-                ansiblePlaybook credentialsId: "ansible", 
+                ansiblePlaybook credentialsId: "${env.SSH_KEY}", 
                 	inventory: "${WORKSPACE}/playbooks/inventories/${params.ENV}/hosts", 
                 	playbook: "${WORKSPACE}/playbooks/iotms-controller.yml",
                 	extras: "-t ${params.ACTION}"
-                    	
             }
         }
         stage('Validation') {
