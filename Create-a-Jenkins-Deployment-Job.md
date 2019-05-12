@@ -25,7 +25,7 @@ We'll need to install the following plugins in order to create a parameterized j
 * Thin Backup (thinBackup)
 * Active Choice (uno-choice)
 * Ansible (ansible)
-* Build User (build-user-vars-plugin)
+* User Build Vars (build-user-vars-plugin)
 
 ## Create the Deployment Job
 
