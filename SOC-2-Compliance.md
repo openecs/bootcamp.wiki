@@ -12,19 +12,10 @@ SOC 2 certification is issued by an external auditor after a SaaS provider compl
 * Type I - looks at the controls are in place around the system a point in time.
 * Type II - includes type I and details the operational effectiveness of the system based on the controls described by management.
 
-### Trust Services Criteria
+## Trust Services Criteria
 
-#### Security
-Information and systems are protected against unauthorized access both physical and logical
-
-#### Availability
-Information and systems are available for operation and use as agreed.
-
-#### Processing Integrity
-System processing is complete, valid, accurate, timely, and authorized.
-
-#### Confidentiality
-Information designated as confidential is protected to meet as committed or agreed
-
-#### Privacy
-Personal information is collected, used, retained, disclosed, and disposed in conformity with the commitments in the entity's privacy notice. 
+* **Security** - Information and systems are protected against unauthorized access both physical and logical
+* **Availability** - Information and systems are available for operation and use as agreed.
+* **Processing Integrity** - System processing is complete, valid, accurate, timely, and authorized.
+* **Confidentiality** - Information designated as confidential is protected to meet as committed or agreed
+* **Privacy** - Personal information is collected, used, retained, disclosed, and disposed in conformity with the commitments in the entity's privacy notice. 
