@@ -8,7 +8,7 @@ SOC 2 is an auditing procedure that ensures a service provider securely manage t
 
 SOC 2 certification is issued by an external auditor after a SaaS provider complies with the trust principles. There are two types of SOC 2 reports:
 
-* Type I - looks at the controls are in place around the systems a point in time.
+* Type I - looks at the controls are in place around the system a point in time.
 * Type II - detailing the operational effectiveness of the system based on the controls described by management.
 
  
