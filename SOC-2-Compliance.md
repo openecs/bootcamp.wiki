@@ -6,6 +6,7 @@ SOC 2 is a reporting and auditing procedure that ensures a service provider secu
 ![SOC 2 courtesy of imperva](https://www.imperva.com/learn/wp-content/uploads/sites/13/2019/01/soc-2.png)
 > *Image is courtesy of www.imperva.com*
 
+
 ## SOC 2 Certification
 
 SOC 2 certification is issued by an external auditor after a SaaS provider complies with the trust criteria. There are two types of SOC 2 reports:
