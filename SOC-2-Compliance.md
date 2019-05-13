@@ -1,8 +1,6 @@
 ## What is SOC 2
 
-SOC 2 is a report and auditing procedure that ensures a service provider securely manage the data to protect the interests of the provider and the privacy of its customers. It is a minimal requirement as a SaaS provider. 
-
-SOC 2 defines criteria for managing customer data based on five trust service principles. The criteria are modeled around policies, communications, procedures and monitoring. Each of the criteria have corresponding points of focus, which should be met to demonstrate adherence to the overall criteria.
+SOC 2 is a reporting and auditing procedure that ensures a service provider securely manage the data to protect the interests of a provider and its customers. SOC 2 defines the criteria for managing customer data based on five trust services principles. The criteria are modeled around policies, communications, procedures and monitoring. Each of the criteria have corresponding points of focus, which should be met to demonstrate adherence to the overall criteria.
 
 
 ![SOC 2 courtesy of imperva](https://www.imperva.com/learn/wp-content/uploads/sites/13/2019/01/soc-2.png)
