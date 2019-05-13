@@ -10,19 +10,21 @@ SOC 2 is a reporting and auditing procedure that ensures a service provider secu
 SOC 2 certification is issued by an external auditor after a SaaS provider complies with the trust criteria. There are two types of SOC 2 reports:
 
 * Type I - looks at the controls are in place around the system a point in time.
-* Type II - include type I and details the operational effectiveness of the system based on the controls described by management.
+* Type II - includes type I and details the operational effectiveness of the system based on the controls described by management.
 
-### Security
-Information and systems are protected against unauthorized access, unauthorized disclosure of information, and damage to systems that could compromise the availability, integrity, confidentiality, and privacy of information or systems and affect the entity's ability to meet its objectives
+### Trust Services Criteria
 
-### Availability
-Information and systems are available for operation and use to meet the entity's objectives.
+#### Security
+Information and systems are protected against unauthorized access both physical and logical
 
-### Processing Integrity
-System processing is complete, valid, accurate, timely, and authorized to meet the entity's objectives
+#### Availability
+Information and systems are available for operation and use as agreed.
 
-### Confidentiality
-Information designated as confidential is protected to meet the entity's objectives
+#### Processing Integrity
+System processing is complete, valid, accurate, timely, and authorized.
 
-### Privicy
-Personal information is collected, used, retained, disclosed, and disposed of to meet the entity's obectives
+#### Confidentiality
+Information designated as confidential is protected to meet as committed or agreed
+
+#### Privacy
+Personal information is collected, used, retained, disclosed, and disposed in conformity with the commitments in the entity's privacy notice. 
