@@ -5,6 +5,8 @@ The Payment Card Industry Data Security Standard (PCI DSS) is a set of security 
 To be PCI DSS certified, a service provider must satisfy 12 requirements for handling cardholder data and maintaining a secure network.
 
 ![PCI DSS Requirement](https://www.imperva.com/learn/wp-content/uploads/sites/13/2019/01/pci-dss-requirements.png)
+|Goals|Requirements|
+
 
 Reference:
 https://www.imperva.com/learn/data-security/pci-dss-certification/
