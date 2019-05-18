@@ -56,6 +56,32 @@ cd bootcamp
 brew bundle
 ```
 Note, for High Sierra 10.13 or above, VirtualBox installation will fail unless you allow loading new system extension(s) in System Preferences > Security & Privacy. Click the "Allow" button and reinstall with the following command. In this case you will need to manually re-install VirtualBox and Vagrant.
+
+**Mac OS Mojave VirtualBox Installation Issue and Solution**
+```
+I was able to get the kernel extensions to load the KEXTs without user approval by adding the VirtualBox Apple Developer Team ID in spctl kext-consent
+
+I used the following command to get the Team ID:
+CODE: SELECT ALL   EXPAND VIEW
+codesign -dv --verbose=4 /Applications/VirtualBox.app
+
+Result:
+CODE: SELECT ALL   EXPAND VIEW
+TeamIdentifier=VB5E2TV963
+
+Turn on your Mac, then immediately press and hold Command-R to start up from macOS Recovery.
+Select Disk Utility from the Utilities window, then click Continue.
+From the Disk Utility sidebar, select the volume that you're using, then choose File > Mount from the menu bar. (If the volume is already mounted, this option is dimmed.)
+Then enter your administrator password when prompted.
+Quit Disk Utility.
+Choose Terminal from the Utilities menu in the menu bar.
+Type the command:
+CODE: SELECT ALL   EXPAND VIEW
+spctl kext-consent add VB5E2TV963
+When done, choose Apple () menu > Restart.
+```
+
+
 ```
 brew cask install virtualbox
 brew cask reinstall vagrant
