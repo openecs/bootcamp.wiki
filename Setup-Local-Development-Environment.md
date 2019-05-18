@@ -57,7 +57,8 @@ brew bundle
 ```
 Note, for High Sierra 10.13 or above, VirtualBox installation will fail unless you allow loading new system extension(s) in System Preferences > Security & Privacy. Click the "Allow" button and reinstall with the following command. In this case you will need to manually re-install VirtualBox and Vagrant.
 
-**Mac OS Mojave VirtualBox Installation Issue and Solution**
+**Note VirtualBox is not supported by Mac OS Mojave (10.14)**
+Here are the possible workaround:
 ```
 Try this first
 sudo spctl --master-disable
