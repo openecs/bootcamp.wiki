@@ -59,6 +59,12 @@ Note, for High Sierra 10.13 or above, VirtualBox installation will fail unless y
 
 **Mac OS Mojave VirtualBox Installation Issue and Solution**
 ```
+Try this first
+sudo spctl --master-disable
+sudo spctl --status
+install virtualbox again
+udo spctl --master-enable
+
 I was able to get the kernel extensions to load the KEXTs without user approval by adding the VirtualBox Apple Developer Team ID in spctl kext-consent
 
 I used the following command to get the Team ID:
