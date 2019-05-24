@@ -57,7 +57,7 @@ sudo yum install docker-ce docker-ce-cli containerd.io
 
 ## Start Docker
 ```
-sudo systemctl stgart docker
+sudo systemctl start docker
 ```
 
 # Using Ansible Playbook
@@ -68,4 +68,39 @@ cd ~/workspace/bootcamp/playbooks/roles
 ansible-galaxy init docker
 ```
 
-## Write the Tasks
+## tasks/main.yml
+```
+---
+# tasks file for docker
+
+- name: include OS specific install
+  include: "install_{{ ansible_os_family | lower }}.yml"
+```
+
+## tasks/install_debian.yml
+```
+# execute platform specific installation step
+
+- name: install the required sytem packages
+  apt:
+    update_cache: no
+    name: "{{ item }}"
+    state: present
+  loop:
+      - unzip
+      - tree
+```
+
+## tasks/install_redhat.yml
+```
+# execute platform specific installation step
+
+- name: install the required sytem packages
+  yum:
+    name: "{{ item }}"
+    state: present
+    update_cache: yes
+  loop:
+    - unzip
+    - tree
+```
